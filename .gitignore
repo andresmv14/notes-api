@@ -1,0 +1,18 @@
+# Binarios compilados
+/app
+/bin/
+notes-in-memory
+
+# Cobertura y perfiles
+coverage.out
+*.test
+*.prof
+
+# Entorno local
+.env
+
+# Configuración de editores y del sistema
+.DS_Store
+.idea/
+.vscode/
+.claude/
